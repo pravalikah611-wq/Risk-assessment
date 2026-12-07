@@ -136,40 +136,45 @@ Logging helps investigate suspicious or unauthorized access to the bucket.
 Screenshot: Server Access Logging
 <img width="1492" height="766" alt="image" src="https://github.com/user-attachments/assets/ce489718-acc5-4634-aaad-fc162d70d55b" />
 
+## PART B — AWS RISK ASSESSMENT
 
-
-PART B — AWS RISK ASSESSMENT
-
-Risk Score = Likelihood × Impact
-
-
-PART B — AWS RISK ASSESSMENT
 After checking the S3 configuration, identify possible vulnerabilities and threats.
 
-Risk Formula
-Risk Score = Likelihood × Impact
+### Risk Formula
 
-Likelihood Scale
-Score	Description
-1	Very Low
-2	Low
-3	Medium
-4	High
-5	Very High
-Sample AWS Risk Assessment
-Important: Students must use their actual configuration while preparing the final table.
+**Risk Score = Likelihood × Impact**
 
-Asset	Vulnerability	Threat	Likelihood	Impact	Risk Score	Risk Level	Recommended Mitigation
-S3 Bucket	Versioning disabled	Accidental/malicious data deletion	3	4	12	High	Enable versioning
-S3 Bucket	Access logging disabled	Difficult investigation of unauthorized activity	3	3	9	Medium	Enable appropriate logging
-S3 Bucket	Public access enabled*	Unauthorized data access	4	5	20	Critical	Enable Block Public Access
-S3 Bucket	Weak access permissions*	Unauthorized modification/access	3	4	12	High	Apply least privilege
-image
-PART C — FINAL RISK SUMMARY
+### Likelihood Scale
+
+| Score | Description |
+|---|---|
+| 1 | Very Low |
+| 2 | Low |
+| 3 | Medium |
+| 4 | High |
+| 5 | Very High |
+
+### AWS Risk Assessment
+
+| Asset | Vulnerability | Threat | Likelihood | Impact | Risk Score | Risk Level | Recommended Mitigation |
+|---|---|---|---|---|---|---|---|
+| S3 Bucket | Versioning disabled | Accidental/malicious data deletion | 3 | 4 | 12 | High | Enable versioning |
+| S3 Bucket | Access logging disabled | Difficult investigation of unauthorized activity | 3 | 3 | 9 | Medium | Enable appropriate logging |
+| S3 Bucket | Public access enabled | Unauthorized data access | 4 | 5 | 20 | Critical | Enable Block Public Access |
+| S3 Bucket | Weak access permissions | Unauthorized modification/access | 3 | 4 | 12 | High | Apply least privilege |
+
+## PART C — FINAL RISK SUMMARY
+
 Students should summarize the identified risks.
 
-Cloud	Asset	Major Risk	Risk Level	Mitigation
-AWS	S3 Bucket	Versioning disabled	High	Enable versioning
-AWS	S3 Bucket	Logging disabled	Medium	Enable appropriate logging
-RESULT
-The storage assets in AWS S3 are identified and analyzed. Various security configurations, vulnerabilities, threats, likelihood, and impacts were evaluated. Risk scores were calculated using the Likelihood × Impact method, and appropriate security mitigation measures were recommended. likelihood, and impacts were evaluated. Risk scores were calculated using the Likelihood × Impact method, and appropriate security mitigation measures were recommended.
+| Cloud | Asset | Major Risk | Risk Level | Mitigation |
+|---|---|---|---|---|
+| AWS | S3 Bucket | Versioning disabled | High | Enable versioning |
+| AWS | S3 Bucket | Logging disabled | Medium | Enable appropriate logging |
+
+## RESULT
+
+The storage assets in **AWS S3** are identified and analyzed. Various security configurations, vulnerabilities, threats, likelihood, and impacts were evaluated. Risk scores were calculated using the **Likelihood × Impact** method, and appropriate security mitigation measures were recommended.
+
+
+
