@@ -163,6 +163,9 @@ After checking the S3 configuration, identify possible vulnerabilities and threa
 | S3 Bucket | Public access enabled | Unauthorized data access | 4 | 5 | 20 | Critical | Enable Block Public Access |
 | S3 Bucket | Weak access permissions | Unauthorized modification/access | 3 | 4 | 12 | High | Apply least privilege |
 
+<img width="1032" height="542" alt="image" src="https://github.com/user-attachments/assets/ad657f27-6be6-4a00-8d69-3919d2eaf799" />
+
+
 ## PART C — FINAL RISK SUMMARY
 
 Students should summarize the identified risks.
