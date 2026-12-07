@@ -139,6 +139,11 @@ Screenshot: Server Access Logging
 
 
 PART B — AWS RISK ASSESSMENT
+
+Risk Score = Likelihood × Impact
+
+
+PART B — AWS RISK ASSESSMENT
 After checking the S3 configuration, identify possible vulnerabilities and threats.
 
 Risk Formula
@@ -167,4 +172,4 @@ Cloud	Asset	Major Risk	Risk Level	Mitigation
 AWS	S3 Bucket	Versioning disabled	High	Enable versioning
 AWS	S3 Bucket	Logging disabled	Medium	Enable appropriate logging
 RESULT
-The storage assets in AWS S3 are identified and analyzed. Various security configurations, vulnerabilities, threats, likelihood, and impacts were evaluated. Risk scores were calculated using the Likelihood × Impact method, and appropriate security mitigation measures were recommended.
+The storage assets in AWS S3 are identified and analyzed. Various security configurations, vulnerabilities, threats, likelihood, and impacts were evaluated. Risk scores were calculated using the Likelihood × Impact method, and appropriate security mitigation measures were recommended. likelihood, and impacts were evaluated. Risk scores were calculated using the Likelihood × Impact method, and appropriate security mitigation measures were recommended.
